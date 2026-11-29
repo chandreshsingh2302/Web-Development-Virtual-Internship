@@ -1,29 +1,29 @@
-# Chandresh Singh — Developer Portfolio
+# Chandresh Singh — Web Development Virtual Internship
 
-A responsive, dark-themed personal portfolio built with semantic HTML, CSS, and JavaScript.
+This repository contains my work for the Web Development Virtual Internship.
 
-## About
-- **Name:** Chandresh Singh
-- **Headline:** Aspiring Software Developer
-- **Education:** B.Tech in Computer Science & Engineering, GL Bajaj Institute of Technology and Management (AKTU), 2023–2027
-- **CGPA:** 7.56
-- **Email:** casingh2004@gmail.com
+## Task 1 — Build the Page Structure
+Created a multi-section personal portfolio using semantic HTML, including About, Skills, Projects, Learning and Contact sections.
 
-## Sections
-- Introduction and developer summary
-- About and education
-- Technical skills
-- Three selected projects: Next Cart, Cattle Breed Detection, and SpendSaathi
-- Apna College Alpha DSA Course
-- Contact details and social profiles
+## Task 2 — Style It with CSS
+Moved the page styling into the external `styles.css` file, applied a dark navy and blue/violet colour scheme, added the Google Font Inter, improved spacing and hover/focus effects, and used CSS Grid and Flexbox. The three project cards display side by side on laptop/desktop screens and stack vertically on phone screens through responsive media queries.
+
+## Project files
+- `index.html` — page structure and JavaScript interactions
+- `styles.css` — external CSS stylesheet
+- `README.md` — project overview
+- `Task1_Submission_Report.pdf` — Task 1 report
+- `Task2_CSS_Styling_Report.docx` — Task 2 report
+- `screenshots/` — desktop and mobile screenshots
 
 ## Run locally
-1. Clone or download this repository.
-2. Open `index.html` in a browser, or open the folder in Visual Studio Code.
-3. For live reload, use the VS Code Live Server extension.
+Open `index.html` in a web browser. An internet connection is needed to load Inter from Google Fonts; fallback system fonts are included.
 
-## Contact form
-The form validates its fields in the browser and opens the visitor's default email application with a pre-filled message addressed to `casingh2004@gmail.com`. It does not use a backend or store submissions.
+## Author
+**Chandresh Singh**  
+B.Tech — Computer Science & Engineering, GL Bajaj Institute of Technology and Management (AKTU), 2023–2027  
+Email: casingh2004@gmail.com
 
-## Built with
-HTML5 · CSS3 · JavaScript
+- GitHub: https://github.com/chandreshsingh2302
+- LinkedIn: https://www.linkedin.com/in/chandresh-singh-0b9b96304/
+- LeetCode: https://leetcode.com/u/Chandresh2302/
